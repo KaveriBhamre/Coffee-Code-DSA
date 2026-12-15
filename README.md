@@ -54,6 +54,7 @@ This repository serves as my DSA journal, showcasing my consistency, coding prac
 | [0031-next-permutation](https://github.com/KaveriBhamre/Coffee-Code-DSA/tree/master/0031-next-permutation) |
 | [0035-search-insert-position](https://github.com/KaveriBhamre/Coffee-Code-DSA/tree/master/0035-search-insert-position) |
 | [0041-first-missing-positive](https://github.com/KaveriBhamre/Coffee-Code-DSA/tree/master/0041-first-missing-positive) |
+| [0048-rotate-image](https://github.com/KaveriBhamre/Coffee-Code-DSA/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/KaveriBhamre/Coffee-Code-DSA/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/KaveriBhamre/Coffee-Code-DSA/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/KaveriBhamre/Coffee-Code-DSA/tree/master/0066-plus-one) |
@@ -140,6 +141,7 @@ This repository serves as my DSA journal, showcasing my consistency, coding prac
 | [0007-reverse-integer](https://github.com/KaveriBhamre/Coffee-Code-DSA/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/KaveriBhamre/Coffee-Code-DSA/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/KaveriBhamre/Coffee-Code-DSA/tree/master/0013-roman-to-integer) |
+| [0048-rotate-image](https://github.com/KaveriBhamre/Coffee-Code-DSA/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/KaveriBhamre/Coffee-Code-DSA/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/KaveriBhamre/Coffee-Code-DSA/tree/master/0067-add-binary) |
 | [0168-excel-sheet-column-title](https://github.com/KaveriBhamre/Coffee-Code-DSA/tree/master/0168-excel-sheet-column-title) |
@@ -397,6 +399,7 @@ This repository serves as my DSA journal, showcasing my consistency, coding prac
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/KaveriBhamre/Coffee-Code-DSA/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/KaveriBhamre/Coffee-Code-DSA/tree/master/0073-set-matrix-zeroes) |
 | [0200-number-of-islands](https://github.com/KaveriBhamre/Coffee-Code-DSA/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/KaveriBhamre/Coffee-Code-DSA/tree/master/0695-max-area-of-island) |
