@@ -175,6 +175,7 @@ This repository serves as my DSA journal, showcasing my consistency, coding prac
 | [3870-count-commas-in-range](https://github.com/KaveriBhamre/Coffee-Code-DSA/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/KaveriBhamre/Coffee-Code-DSA/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/KaveriBhamre/Coffee-Code-DSA/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/KaveriBhamre/Coffee-Code-DSA/tree/master/3894-traffic-signal-color) |
 | [3945-digit-frequency-score](https://github.com/KaveriBhamre/Coffee-Code-DSA/tree/master/3945-digit-frequency-score) |
 ## Database
 |  |
@@ -390,6 +391,7 @@ This repository serves as my DSA journal, showcasing my consistency, coding prac
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/KaveriBhamre/Coffee-Code-DSA/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3136-valid-word](https://github.com/KaveriBhamre/Coffee-Code-DSA/tree/master/3136-valid-word) |
 | [3498-reverse-degree-of-a-string](https://github.com/KaveriBhamre/Coffee-Code-DSA/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/KaveriBhamre/Coffee-Code-DSA/tree/master/3894-traffic-signal-color) |
 ## String Matching
 |  |
 | ------- |
@@ -492,6 +494,7 @@ This repository serves as my DSA journal, showcasing my consistency, coding prac
 | [2073-time-needed-to-buy-tickets](https://github.com/KaveriBhamre/Coffee-Code-DSA/tree/master/2073-time-needed-to-buy-tickets) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/KaveriBhamre/Coffee-Code-DSA/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/KaveriBhamre/Coffee-Code-DSA/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/KaveriBhamre/Coffee-Code-DSA/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
